@@ -1,26 +1,26 @@
-# Demo: FontIcon estourando no iOS (Vaadin)
+# Demo: FontIcon blowing up on iOS (Vaadin)
 
-Este projeto demonstra um problema visual no Vaadin ao utilizar ícones baseados em fonte (FontIcon / Font Awesome) no iOS (iPhone/iPad). O objetivo é servir de repositório de reprodução mínima (MCVE) para abrir uma issue no Vaadin.
+This project demonstrates a visual issue in Vaadin when using font-based icons (FontIcon / Font Awesome) on iOS (iPhone). The goal is to serve as a minimal reproducible example repository to open an issue in Vaadin.
 
-## Resumo do problema
-- Ambiente afetado: iOS. Em navegadores desktop e Android o problema não ocorre.
-- Sintoma: quando um FontIcon é usado diretamente dentro de componentes como Button ou em layouts (ex.: HorizontalLayout), o ícone “estoura” para fora do container, ocupando a tela inteira ou grande parte dela.
-- Comportamento correto: quando o mesmo ícone é colocado dentro de um <span>, o tamanho e posicionamento ficam corretos.
+## Problem summary
+- Affected environment: iOS. The issue does not occur on desktop browsers or Android.
+- Symptom: when a FontIcon is used directly inside components like Button or in layouts (e.g., HorizontalLayout), the icon “blows up” outside the container, taking up the entire screen or a large portion of it.
+- Correct behavior: when the same icon is placed inside a <span>, the size and positioning are correct.
 
-## Reproduzir
-O projeto possui três rotas que mostram o mesmo conjunto de ícones em contextos diferentes:
+## How to reproduce
+The project has three routes that show the same set of icons in different contexts:
 
-1) Buttons (rota "/" ou "/buttons")
-   - Classe: com.example.application.views.ButtonView
-   - Os ícones são usados como icon do componente Button.
+1) Buttons (route "/" or "/buttons")
+    - Class: com.example.application.views.ButtonView
+    - The icons are used as the Button component’s icon.
 
-2) Spans (rota "/spans")
-   - Classe: com.example.application.views.SpanView
-   - Os ícones são renderizados dentro de um elemento <span>.
+2) Spans (route "/spans")
+    - Class: com.example.application.views.SpanView
+    - The icons are rendered inside a <span> element.
 
-3) Direct (rota "/direct")
-   - Classe: com.example.application.views.DirectView
-   - Os ícones são adicionados diretamente ao Layout.
+3) Direct (route "/direct")
+    - Class: com.example.application.views.DirectView
+    - The icons are added directly to the Layout.
 
-## Ambiente onde foi observado
-- iOS 16 e 17, Safari e Chrome.
+## Environment where it was observed
+- iOS 16 and 17, Safari and Chrome.
